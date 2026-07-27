@@ -1,6 +1,6 @@
 # React Mini Market
 
-A front-end e-commerce single-page application built with React. The project demonstrates state management using React Context API for managing product catalogs and shopping cart workflows.
+A front-end e-commerce single-page application built with React. The project demonstrates dynamic catalog rendering and global state management for a computer electronics store using React Context API.
 
 ---
 
@@ -15,8 +15,8 @@ Build Tooling: Create React App
 
 ## Project Structure
 
-src/components: Reusable UI components including product cards and layout elements.
-src/context: Global application state management for shopping cart operations.
+src/components: Reusable UI components including product cards, catalog lists, and shopping cart elements.
+src/context: Global application state management for cart operations (adding/removing items, total calculation).
 src/index.js: Application entry point.
 
 ---
@@ -24,10 +24,10 @@ src/index.js: Application entry point.
 ## Key Features
 
 Product Catalog
-Renders dynamic product lists with detailed items.
+Renders dynamic product cards featuring electronics and accessories (laptops, peripherals, displays) with responsive grid architecture.
 
 Cart State Management
-Utilizes React Context API to manage cart items, item quantities, and total price calculation globally without prop drilling.
+Utilizes custom React Context (`CartContext`) to handle adding items to the cart and updating cart status globally without prop drilling.
 
 ---
 
