@@ -6,10 +6,10 @@ A front-end e-commerce single-page application built with React. The project dem
 
 ## Tech Stack & Tools
 
-Framework: React.js
-State Management: React Context API
-Styling: CSS
-Build Tooling: Create React App
+* **Framework:** React.js
+* **State Management:** React Context API
+* **Styling:** CSS
+* **Build Tooling:** Create React App
 
 ---
 
